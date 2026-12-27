@@ -1,5 +1,14 @@
 # MaternalAI
 
+## 📱 Telefon kontrolü — QR
+
+[**Kontrol paneli QR kodunu aç**](https://bekiroglumuhammedenes-cyber.github.io/MaternalAI/kontrol-qr.html)
+
+[![MaternalAI kontrol QR kodu](https://bekiroglumuhammedenes-cyber.github.io/MaternalAI/assets/maternalai-kontrol-qr.svg)](https://bekiroglumuhammedenes-cyber.github.io/MaternalAI/kontrol-qr.html)
+
+Telefon ve bilgisayar aynı yerel ağda olmalı. MaternalAI paneli bilgisayarda açık kalmalıdır.
+
+
 Gebelik döneminde ortam konforu ve ergonomi için tasarlanan öğrenci projesi.
 
 [Proje sitesi](https://bekiroglumuhammedenes-cyber.github.io/MaternalAI/) · [Web sunumu](https://bekiroglumuhammedenes-cyber.github.io/MaternalAI/sunum.html) · [PowerPoint](MaternalAI.pptx)
